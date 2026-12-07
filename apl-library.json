@@ -1,0 +1,20 @@
+{
+  "name": "stix2_validator",
+  "package": "stix2-validator",
+  "version": "1.0.0",
+  "title": "مكتبة stix2_validator — مكتبة stix2validator للغة APL للغة APL",
+  "description": "مكتبة stix2validator للغة APL. كلمات عربية للغة APL تلف حزمة stix2validator.",
+  "entry": "stix2_validator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stix2-validator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stix2_validator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stix2_validator"
+}
