@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة stix2_validator للغة APL
 
 مكتبة stix2validator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `stix2validator`.
